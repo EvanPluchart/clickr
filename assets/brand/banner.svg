@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C6CFF"/><stop offset="1" stop-color="#4F8BFF"/></linearGradient></defs><rect width="1280" height="400" fill="#0D0E12"/>
+<path fill="#7C6CFF" fill-opacity="0.16" d="M 1074 200 A 46 46 0 1 0 1166 200 A 46 46 0 1 0 1074 200 Z"/>
+<path fill="#7C6CFF" fill-opacity="0.12" d="M 1226.77 306.77 A 151 151 0 1 1 1226.77 93.23 A 23 23 0 0 1 1194.25 125.75 A 105 105 0 1 0 1194.25 274.25 A 23 23 0 0 1 1226.77 306.77 Z"/>
+<path fill="#4F8BFF" fill-opacity="0.07" d="M 1291.83 371.83 A 243 243 0 1 1 1291.83 28.17 A 23 23 0 0 1 1259.3 60.7 A 197 197 0 1 0 1259.3 339.3 A 23 23 0 0 1 1291.83 371.83 Z"/>
+<g transform="translate(96 104)"><rect width="192" height="192" rx="44" fill="url(#g)"/><path fill="#fff" transform="translate(96 96) scale(0.45) translate(-128 -128)" d="M 112 128 A 24 24 0 1 0 160 128 A 24 24 0 1 0 112 128 Z M 188.33 180.33 A 74 74 0 1 1 188.33 75.67 A 12 12 0 0 1 171.36 92.64 A 50 50 0 1 0 171.36 163.36 A 12 12 0 0 1 188.33 180.33 Z M 218.02 210.02 A 116 116 0 1 1 218.02 45.98 A 12 12 0 0 1 201.05 62.95 A 92 92 0 1 0 201.05 193.05 A 12 12 0 0 1 218.02 210.02 Z"/></g>
+<text x="336" y="214" font-family="Segoe UI Variable Display, Segoe UI" font-weight="700" font-size="104" fill="#E9EBF1" letter-spacing="-2">clickr</text>
+<text x="342" y="268" font-family="Segoe UI Variable Text, Segoe UI" font-size="30" fill="#8B91A1">A tiny, precise auto clicker for Windows.</text></svg>
