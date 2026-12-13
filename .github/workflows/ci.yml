@@ -36,7 +36,7 @@ jobs:
         run: cargo build --release --locked
 
       - name: Upload executable
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Clickr-${{ github.sha }}
           path: target/release/clickr.exe
